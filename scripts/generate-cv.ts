@@ -192,7 +192,7 @@ function buildHtml(data: CVData, labels: CVLabels, fit: Fit = { font: 1, space: 
     </div>`).join('')}
   </section>
 
-  <section>
+  ${cvProjects.length ? `<section>
     <h2>${esc(labels.sections.projects)}</h2>
     ${cvProjects.map((p) => {
       const demoUrl = pickLink(p, ['demo', 'site']);
@@ -210,7 +210,7 @@ function buildHtml(data: CVData, labels: CVLabels, fit: Fit = { font: 1, space: 
       <p>${esc(shortDesc(p.description))} <b>${esc(labels.stack)}:</b> ${p.techStack.map(esc).join(', ')}.</p>
     </div>`;
     }).join('')}
-  </section>
+  </section>` : ''}
 
   <section>
     <h2>${esc(labels.sections.skills)}</h2>

@@ -2,11 +2,11 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Andrew Garcia Mosquera",
-    "label": "Ingeniero de Software · Fundador de Lyroo",
+    "label": "Desarrollador Full Stack · Fundador de Lyroo",
     "email": "contact@andrewgarcia.dev",
     "phone": "+57 320 657 4470",
     "url": "https://andrewgarcia.dev",
-    "summary": "Ingeniero de software y fundador de Lyroo S.A.S, una startup colombiana que desarrolla LyrooPOS — un punto de venta offline-first con un motor de facturación electrónica DIAN embebido. Especializado en desarrollo backend y arquitectura de aplicaciones (Java/Spring Boot, Go, arquitectura hexagonal). Actualmente desarrollo sistemas de core bancario en COFINCAFE y software full-stack para clientes en JAMS Technologies, mientras lidero producto e ingeniería en Lyroo. Sólida base en QA, código limpio y metodologías ágiles.",
+    "summary": "Desarrollador full stack con más de 4 años llevando software a producción: backend en Java con Spring Boot y Quarkus y en Node.js con NestJS, frontend en React y Angular con TypeScript. Desarrollo servicios en Java 21 y Spring Boot 3 para la plataforma bancaria en producción de una cooperativa financiera (Apache Fineract) y fundé Lyroo, un SaaS multi-tenant con clientes que pagan. Trabajo a diario con agentes de IA para programar y construyo funciones de IA: agentes con MCP y RAG con pgvector.",
     "location": {
       "city": "Armenia",
       "region": "Quindío",
@@ -28,50 +28,63 @@
   "work": [
     {
       "name": "Financiera Cofincafé (Cooperativa de Ahorro y Crédito)",
-      "position": "Desarrollador de Software Junior",
+      "position": "Desarrollador Java Junior",
       "location": "Armenia, Quindío, Colombia",
       "startDate": "2026-08",
-      "summary": "Vinculado como desarrollador tras la práctica, continuando en la plataforma de core bancario de la cooperativa.",
+      "summary": "Plataforma bancaria en producción de una cooperativa de ahorro y crédito.",
       "highlights": [
-        "Desarrollo y mantenimiento de funcionalidades sobre el core bancario Apache Fineract",
-        "Soporte a productos financieros y configuración de módulos bancarios en producción"
+        "Desarrollo servicios en Java 21 y Spring Boot 3 que consumen el core (Apache Fineract, en AWS) a través de un API Gateway con Feign, y pantallas en Angular sobre un fork de Mifos Web App",
+        "Detecté antes de producción una regresión que aprobaba cuentas conjuntas sin cotitular y un parámetro mal configurado que dejaba inoperante un tope tributario; en mi último ticket escribí 31 pruebas de integración (JUnit 5, Mockito)",
+        "Construí la validación de la etapa de afiliación en el flujo de originación de créditos; Scrum con Jira, una rama por ticket y merge requests con revisión de pares"
+      ]
+    },
+    {
+      "name": "Financiera Cofincafé (Cooperativa de Ahorro y Crédito)",
+      "position": "Practicante de desarrollo de software",
+      "location": "Armenia, Quindío, Colombia",
+      "startDate": "2026-01",
+      "endDate": "2026-07",
+      "summary": "Práctica universitaria en el core bancario de la cooperativa, construido sobre Apache Fineract y Mifos.",
+      "highlights": [
+        "Implementación de productos financieros y configuración de módulos bancarios en Apache Fineract y Mifos",
+        "Resolución de incidencias en producción y contribución a mejoras del sistema"
+      ]
+    },
+    {
+      "name": "Lyroo S.A.S",
+      "position": "Fundador e Ingeniero de Software (medio tiempo)",
+      "location": "Armenia, Quindío, Colombia · Remoto",
+      "startDate": "2024-01",
+      "summary": "SaaS multi-tenant para pymes colombianas, a medio tiempo y en paralelo a un empleo de tiempo completo.",
+      "highlights": [
+        "API REST multi-tenant en Node.js con NestJS y Prisma sobre PostgreSQL y Redis: contrato OpenAPI (40 rutas), aislamiento por tenant, permisos por rol y 385 pruebas automatizadas, con 8 pipelines de CI/CD y despliegue con Docker. En producción con clientes que pagan",
+        "Frontend del producto principal en React 18 y TypeScript, una PWA contable y tres aplicaciones web con vistas en tiempo real por WebSocket; microfrontends; apps móviles primero en React Native y hoy en Kotlin",
+        "Construí un POS offline-first con motor de facturación electrónica DIAN (UBL 2.1), reescribí su backend en Go sin perder funcionalidad e integré agentes de IA vía MCP"
       ]
     },
     {
       "name": "JAMS Technologies",
       "position": "Desarrollador Full Stack",
       "location": "Colombia · Remoto",
-      "startDate": "2026-04",
-      "summary": "Desarrollo de software web y móvil a la medida para clientes en un estudio de desarrollo colombiano, desde MVPs hasta plataformas empresariales escalables.",
+      "startDate": "2023-06",
+      "endDate": "2025-12",
+      "summary": "Software a la medida para clientes externos de la empresa, de la especificación a producción.",
       "highlights": [
-        "Desarrollo de funcionalidades full-stack entre front-end, API y base de datos",
-        "Entrega de proyectos de cliente a producción según el alcance y los plazos acordados"
+        "APIs REST y microservicios en Java (Spring Boot y Quarkus) y en Node.js con NestJS, sobre bases de datos SQL y MongoDB; procedimientos almacenados y triggers en Oracle PL/SQL que siguen en producción",
+        "Frontends en Angular y en Next.js con React, incluidos microfrontends, integrados con esas APIs",
+        "Despliegues en Google Cloud (GKE y Cloud Run) con Docker, monitoreados con Datadog"
       ]
     },
     {
-      "name": "Financiera Cofincafé (Cooperativa de Ahorro y Crédito)",
-      "position": "Practicante de Desarrollo",
-      "location": "Armenia, Quindío, Colombia",
-      "startDate": "2026-01",
-      "endDate": "2026-07",
-      "summary": "Apoyo en el desarrollo y soporte del sistema de core bancario usando Apache Fineract y Mifos.",
+      "name": "Freelance",
+      "position": "Desarrollador de software freelance",
+      "location": "Quindío, Colombia",
+      "startDate": "2022-01",
+      "endDate": "2023-05",
+      "summary": "Sistemas a la medida para negocios locales del Quindío, con clientes por referidos.",
       "highlights": [
-        "Apoyo en la implementación de productos financieros y la configuración de módulos bancarios",
-        "Resolución de incidencias y contribución a mejoras del sistema",
-        "Trabajo con la plataforma bancaria open-source Apache Fineract y Mifos"
-      ]
-    },
-    {
-      "name": "Lyroo S.A.S",
-      "position": "Fundador e Ingeniero de Software Líder",
-      "location": "Armenia, Quindío, Colombia · Remote-first",
-      "startDate": "2025-05",
-      "summary": "Fundé Lyroo, una startup de software para pymes colombianas: LyrooPOS — un punto de venta de escritorio con un motor de facturación electrónica DIAN embebido (offline-first, facturación ilimitada sin costos por documento) — y Lyroo Build, un estudio boutique de software a la medida.",
-      "highlights": [
-        "Desarrollé LyrooPOS de extremo a extremo: backend en Go (Wails) con más de 31 servicios + frontend en React 18 sobre PostgreSQL — v1.2 en producción, primeros clientes activos desde julio de 2026",
-        "Diseñé un core de facturación electrónica DIAN embebido (UBL 2.1) — facturación electrónica ilimitada sin APIs de terceros ni costos por folio",
-        "Diseñé una arquitectura offline-first: datos locales con respaldos en la nube cifrados con AES-256, apps de cocina/mesero en tiempo real vía WebSocket y datáfonos Bold",
-        "Lidero producto, ingeniería, ventas y onboarding de clientes, incluida la gestión de certificados digitales DIAN para los clientes"
+        "Sistemas de inventario y productos para La Lechona del Parque S.A.S. (Parque Nacional del Café; luego adoptó LyrooPOS), una salsamentaria y El Café de Alfredo (Barcelona, Quindío)",
+        "Sitio web de La Taquería AXM; Spring Boot, TypeScript, React y Python"
       ]
     }
   ],
@@ -110,8 +123,8 @@
     },
     {
       "name": "Scrum Fundamentals Certified (SFC)",
-      "issuer": "VMEdu inc",
-      "date": "2024-02"
+      "issuer": "SCRUMstudy",
+      "date": "2024-08"
     },
     {
       "name": "Desarrollo Web y UX/UI",
@@ -136,54 +149,86 @@
   ],
   "skills": [
     {
-      "name": "Lenguajes",
+      "name": "Backend",
       "keywords": [
-        "Java",
+        "Java 21",
+        "Spring Boot 3",
+        "Quarkus",
+        "Spring Security",
+        "JPA/Hibernate",
+        "Node.js",
+        "NestJS",
+        "Prisma",
         "Go",
-        "TypeScript",
-        "Python",
-        "SQL"
+        "Python; REST",
+        "OpenAPI",
+        "SOAP/WSDL",
+        "WebSocket",
+        "microservicios"
       ]
     },
     {
-      "name": "Frameworks y Librerías",
+      "name": "Frontend y móvil",
       "keywords": [
-        "Spring Boot",
-        "React",
-        "Node.js",
+        "TypeScript",
+        "JavaScript",
+        "React 18",
         "Next.js",
         "Angular",
-        "Wails",
-        "Selenium"
+        "microfrontends",
+        "Tailwind CSS",
+        "PWA",
+        "React Native",
+        "Kotlin (Jetpack Compose)"
       ]
     },
     {
-      "name": "DevOps y Herramientas",
+      "name": "Datos y mensajería",
       "keywords": [
-        "Git",
+        "PostgreSQL",
+        "MySQL",
+        "SQL Server",
+        "Oracle (PL/SQL)",
+        "MongoDB",
+        "Redis",
+        "pgvector; RabbitMQ",
+        "Kafka",
+        "IBM MQ"
+      ]
+    },
+    {
+      "name": "Nube y DevOps",
+      "keywords": [
         "Docker",
-        "Cloudflare (Pages/D1/R2)",
-        "Scrum"
+        "GitHub Actions",
+        "GitLab CI",
+        "AWS",
+        "Google Cloud (GKE",
+        "Cloud Run)",
+        "Cloudflare (Workers/Pages/D1/R2)",
+        "Linux",
+        "Datadog"
       ]
     },
     {
-      "name": "Ingeniería de Software",
+      "name": "IA",
       "keywords": [
-        "POO",
-        "Patrones de Diseño",
-        "Estructuras de Datos",
-        "Código Limpio",
-        "Arquitectura Hexagonal",
-        "Microservicios"
+        "Desarrollo asistido por IA a diario con Claude Code",
+        "Cursor",
+        "GitHub Copilot y OpenCode; agentes de IA con MCP; RAG con búsqueda híbrida vectorial y de texto completo"
       ]
     },
     {
-      "name": "Áreas de Especialización",
+      "name": "Calidad y prácticas",
       "keywords": [
-        "Desarrollo Backend y Frontend",
-        "Arquitectura de Software",
-        "QA",
-        "Usabilidad"
+        "JUnit 5",
+        "Mockito",
+        "Vitest",
+        "Playwright; arquitectura hexagonal",
+        "DDD",
+        "Spec-Driven Development",
+        "código limpio; Scrum",
+        "Jira"
       ]
     }
   ],
@@ -194,13 +239,13 @@
     },
     {
       "language": "Inglés",
-      "fluency": "Profesional"
+      "fluency": "B2"
     }
   ],
   "projects": [
     {
       "name": "LyrooPOS — Punto de venta para restaurantes",
-      "description": "El producto insignia de Lyroo: un punto de venta de escritorio para restaurantes colombianos, en producción en v1.2 y con clientes de pago desde julio de 2026. Ventas optimizadas para pantalla táctil, apps de cocina y mesero en tiempo real por WebSocket, inventario con descuento automático y división de cuentas.",
+      "description": "El producto insignia de Lyroo: un punto de venta de escritorio para restaurantes colombianos, en producción con clientes de pago. Ventas optimizadas para pantalla táctil, apps de cocina y mesero en tiempo real por WebSocket, inventario con descuento automático y división de cuentas.",
       "keywords": [
         "Go",
         "Wails",
@@ -210,7 +255,7 @@
         "WebSocket"
       ],
       "roles": [
-        "Fundador e Ingeniero Principal"
+        "Fundador e Ingeniero de Software"
       ],
       "url": "https://pos-system.v1.andrewgarcia.dev",
       "entity": "Lyroo S.A.S"
@@ -242,7 +287,7 @@
         "React"
       ],
       "roles": [
-        "Fundador e Ingeniero Principal"
+        "Fundador e Ingeniero de Software"
       ],
       "entity": "Lyroo S.A.S"
     },
@@ -257,7 +302,7 @@
         "SQLCipher"
       ],
       "roles": [
-        "Fundador e Ingeniero Principal"
+        "Fundador e Ingeniero de Software"
       ],
       "entity": "Lyroo S.A.S"
     },
@@ -272,7 +317,7 @@
         "WebGPU"
       ],
       "roles": [
-        "Fundador e Ingeniero Principal"
+        "Fundador e Ingeniero de Software"
       ],
       "entity": "Lyroo S.A.S"
     },

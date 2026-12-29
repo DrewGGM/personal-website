@@ -39,7 +39,7 @@ export default function Hero({ data }: HeroProps) {
 
   const completedProjects = data.projects.filter((p) => p.status === 'completed').length;
   const stats = [
-    { value: 3, suffix: '+', label: t.hero.stats.yearsCoding },
+    { value: 4, suffix: '+', label: t.hero.stats.yearsCoding },
     { value: completedProjects, suffix: '', label: t.hero.stats.projectsShipped },
     { value: data.certifications.length, suffix: '', label: t.hero.stats.certifications },
     { value: 1, suffix: '', label: t.hero.stats.startupFounded },
@@ -150,8 +150,8 @@ export default function Hero({ data }: HeroProps) {
                 <span className="code-string">"Java"</span>,{' '}
                 <span className="code-string">"Spring Boot"</span>,{'\n'}
                 {'           '}
-                <span className="code-string">"Python"</span>,{' '}
-                <span className="code-string">"Go"</span>,{' '}
+                <span className="code-string">"Node.js"</span>,{' '}
+                <span className="code-string">"React"</span>,{' '}
                 <span className="code-string">"Angular"</span>
                 <span className="code-bracket">]</span>,{'\n'}
                 {'  '}<span className="code-variable">currentlyAt</span>:{' '}

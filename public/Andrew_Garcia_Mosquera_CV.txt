@@ -1,62 +1,65 @@
 Andrew Garcia Mosquera
-Software Engineer | Founder of Lyroo
+Full-Stack Software Engineer | Founder of Lyroo
 Armenia, Quindio, Colombia | contact@andrewgarcia.dev | +57 320 657 4470 | andrewgarcia.dev | linkedin.com/in/andrewgarciam |
 github.com/DrewGGM
 SUMMARY
-Software engineer and founder of Lyroo S.A.S, a Colombian startup building LyrooPOS - an offline-first point of sale with an embedded
-DIAN electronic invoicing engine. Specialized in backend development and application architecture (Java/Spring Boot, Go, hexagonal
-architecture). Currently building core banking systems at COFINCAFE and full-stack client software at JAMS Technologies, while leading
-product and engineering at Lyroo. Strong foundation in QA, clean code and agile methodologies.
+Full-stack software engineer with 4+ years shipping software to production: Java with Spring Boot and Quarkus and Node.js with NestJS on
+the back end, React and Angular with TypeScript on the front end. I build Java 21 and Spring Boot 3 services for the production banking
+platform of a financial cooperative (Apache Fineract), and I founded Lyroo, a multi-tenant SaaS with paying customers. I work with AI
+coding agents every day and build AI features: MCP agents and RAG with pgvector.
 EXPERIENCE
-Junior Software Developer
+Junior Java Developer
 Financiera Cofincafé (Cooperativa de Ahorro y Crédito) | Armenia, Quindio, Colombia | Aug 2026 - Present
-Hired into a permanent engineering role after the internship, continuing on the cooperative's core banking platform.
-Developing and maintaining features on the Apache Fineract core banking system
-Supporting financial products and banking module configuration in production
-Development Intern
+Production banking platform of a savings and credit cooperative.
+Build Java 21 and Spring Boot 3 services that call the core (Apache Fineract, on AWS) through an API Gateway with Feign, plus Angular
+screens on a fork of the Mifos Web App
+Caught two defects before production: a regression that approved joint accounts without a co-holder and a misconfigured parameter that
+disabled a tax cap; wrote 31 integration tests for my latest ticket (JUnit 5, Mockito)
+Built the membership-stage validation in the loan origination flow; Scrum with Jira, one branch per ticket and peer-reviewed merge
+requests
+Software Development Intern
 Financiera Cofincafé (Cooperativa de Ahorro y Crédito) | Armenia, Quindio, Colombia | Jan 2026 - Jul 2026
-Assisted in the development and support of the core banking system using Apache Fineract and Mifos.
-Helped implement financial products and configure banking modules
-Resolved issues and contributed to system improvements
-Worked with the Apache Fineract and Mifos open-source banking platform
+University internship on the cooperative's core banking system, built on Apache Fineract and Mifos.
+Implemented financial products and configured banking modules on Apache Fineract and Mifos
+Resolved production issues and contributed to system improvements
+Founder & Software Engineer (part-time)
+Lyroo S.A.S | Armenia, Quindio, Colombia | Remote | Jan 2024 - Present
+Multi-tenant SaaS for Colombian small businesses, built part-time alongside full-time employment.
+Multi-tenant REST API in Node.js with NestJS and Prisma on PostgreSQL and Redis: OpenAPI contract (40 endpoints), tenant isolation,
+role-based permissions and 385 automated tests, shipped through 8 CI/CD pipelines with Docker. In production with paying customers
+Front end of the main product in React 18 and TypeScript, an accounting PWA and three web apps with real-time views over WebSocket;
+micro-frontends; mobile apps first in React Native, now in Kotlin
+Built an offline-first point of sale with a DIAN electronic invoicing engine (UBL 2.1), rewrote its back end in Go without losing features, and
+integrated AI agents through MCP
 Full Stack Developer
-JAMS Technologies | Colombia | Remote | Apr 2026 - Present
-Building custom web and mobile software for clients at a Colombian development studio, from MVPs through to scalable enterprise
-platforms.
-Developing full-stack features across the front end, API and database
-Delivering client projects to production against agreed scope and deadlines
-Founder & Lead Software Engineer
-Lyroo S.A.S | Armenia, Quindio, Colombia | Remote-first | May 2025 - Present
-Founded Lyroo, a software startup for Colombian SMBs: LyrooPOS - a desktop point of sale with an embedded DIAN electronic
-invoicing engine (offline-first, unlimited invoicing with no per-document fees) - and Lyroo Build, a boutique custom software studio.
-Built LyrooPOS end-to-end: Go (Wails) backend with 31+ services + React 18 frontend over PostgreSQL - v1.2 in production, first
-active customers since July 2026
-Engineered an embedded DIAN e-invoicing core (UBL 2.1) - unlimited electronic invoicing without third-party APIs or per-folio costs
-Designed offline-first architecture: local data with AES-256 encrypted cloud backups, real-time kitchen/waiter apps via WebSocket,
-Bold payment terminals
-Lead product, engineering, sales and customer onboarding, including DIAN digital-certificate management for clients
-PROJECTS
-LyrooPOS - Restaurant Point of Sale pos-system.v1.andrewgarcia.dev | gh:DrewGGM/demo-pos-system
-Lyroo's flagship product: a desktop point of sale for Colombian restaurants, in production at v1.2 with paying customers since July 2026.
-Stack: Go, Wails, React, TypeScript, PostgreSQL, WebSocket.
-AI Content Bot ai-content-bot-demo.andrewgarcia.dev | gh:DrewGGM/ai-content-bot
-Generates reels, carousels, posts and code-rendered motion videos for any brand, driven by ANY coding agent (Claude Code, Codex,
-Gemini CLI, Cursor...) or any OpenAI-compatible LLM API, OpenRouter or Ollama. Stack: Node.js, TypeScript, AI Agents, Remotion,
-FFmpeg, Cloudflare D1/R2.
-VetApp - Veterinary clinic management gh:DrewGGM/Proyecto-AppsEmpresariales-VetApi
-Full-stack management system for veterinary clinics: owners and pets, appointments and medical consultations, vaccinations,
-treatments, and reminders. Stack: Java 17, Spring Boot 3.4, DDD, MySQL, Angular 19, Tailwind.
+JAMS Technologies | Colombia | Remote | Jun 2023 - Dec 2025
+Custom software for the company's external clients, from specification to production.
+REST APIs and microservices in Java (Spring Boot and Quarkus) and in Node.js with NestJS, on SQL databases and MongoDB; stored
+procedures and triggers in Oracle PL/SQL that still run in production
+Front ends in Angular and in Next.js with React, including micro-frontends, wired to those APIs
+Deployments on Google Cloud (GKE and Cloud Run) with Docker, monitored with Datadog
+Freelance Software Developer
+Freelance | Quindio, Colombia | Jan 2022 - May 2023
+Custom software for local businesses in Quindío, with clients by referral.
+Inventory and product systems for La Lechona del Parque S.A.S. (Parque Nacional del Café; it later adopted LyrooPOS), a delicatessen
+and El Café de Alfredo (Barcelona, Quindío)
+Website of La Taquería AXM; Spring Boot, TypeScript, React and Python
 SKILLS
-Languages: Java, Go, TypeScript, Python, SQL
-Frameworks & Libraries: Spring Boot, React, Node.js, Next.js, Angular, Wails, Selenium
-DevOps & Tools: Git, Docker, Cloudflare (Pages/D1/R2), Scrum
-Software Engineering: OOP, Design Patterns, Data Structures, Clean Code, Hexagonal Architecture, Microservices
-Areas of Expertise: Backend & Frontend Development, Software Architecture, QA, Usability
-Spoken Languages: Spanish (Native) | English (Professional)
+Back end: Java 21, Spring Boot 3, Quarkus, Spring Security, JPA/Hibernate, Node.js, NestJS, Prisma, Go, Python; REST, OpenAPI,
+SOAP/WSDL, WebSocket, microservices
+Front end & mobile: TypeScript, JavaScript, React 18, Next.js, Angular, micro-frontends, Tailwind CSS, PWA, React Native, Kotlin
+(Jetpack Compose)
+Data & messaging: PostgreSQL, MySQL, SQL Server, Oracle (PL/SQL), MongoDB, Redis, pgvector; RabbitMQ, Kafka, IBM MQ
+Cloud & DevOps: Docker, GitHub Actions, GitLab CI, AWS, Google Cloud (GKE, Cloud Run), Cloudflare (Workers/Pages/D1/R2), Linux,
+Datadog
+AI: Daily AI-assisted development with Claude Code, Cursor, GitHub Copilot and OpenCode; AI agents over MCP; RAG with hybrid vector
+and full-text search
+Quality & practices: JUnit 5, Mockito, Vitest, Playwright; hexagonal architecture, DDD, Spec-Driven Development, clean code; Scrum, Jira
+Spoken Languages: Spanish (Native) | English (B2)
 EDUCATION
 Bachelor's Degree, Software Engineering | Institucion Universitaria EAM | Feb 2023 - Present
 Bootcamp, QA Engineer | TripleTen LatAm | Dec 2024 - Jun 2025
 CERTIFICATIONS
 Spring Boot: Backend Enterprise Professional Certificate (Dev Senior Code, 2025) | QA Engineer Bootcamp (TripleTen LatAm, 2025) |
-Scrum Fundamentals Certified (SFC) (VMEdu inc, 2024) | Desarrollo Web y UX/UI (Next U, 2022) | DevOps, APIs and Microservices
+Scrum Fundamentals Certified (SFC) (SCRUMstudy, 2024) | Desarrollo Web y UX/UI (Next U, 2022) | DevOps, APIs and Microservices
 Architecture Fundamentals (Udemy, 2025) | Angular (Edutin Academy, 2025) | Spring Framework (Udemy, 2025)

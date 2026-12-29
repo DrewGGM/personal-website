@@ -102,9 +102,9 @@ export interface Translation {
 
 const en: Translation = {
   meta: {
-    title: 'Andrew Garcia | Backend Software Engineer — Java, Spring Boot, Go',
+    title: 'Andrew Garcia | Full-Stack Software Engineer — Java, Spring Boot, Node.js, React',
     description:
-      'Andrew Garcia Mosquera — backend software engineer in Armenia, Colombia. Java and Spring Boot, Go, and software architecture. Founder of Lyroo, building LyrooPOS with an embedded DIAN e-invoicing engine. Open to backend and full-stack roles.',
+      'Andrew Garcia Mosquera — full-stack software engineer in Armenia, Colombia, with 4+ years in production: Java with Spring Boot and Quarkus, Node.js with NestJS, React and Angular. Founder of Lyroo, building LyrooPOS with an embedded DIAN e-invoicing engine. Open to remote backend and full-stack roles.',
   },
   nav: {
     home: 'Home',
@@ -119,8 +119,8 @@ const en: Translation = {
     typewriter: [
       'Backend Developer',
       'Software Engineer',
+      'Full-Stack Developer',
       'Startup Founder',
-      'QA Engineer',
       'Problem Solver',
     ],
     description: (headline, location) =>
@@ -166,17 +166,17 @@ const en: Translation = {
     {
       title: 'Founder of Lyroo',
       description:
-        'Building LyrooPOS — an offline-first point of sale with an embedded DIAN electronic-invoicing engine. v1.2 in production with the first active customers, plus Lyroo Build, a custom software studio.',
+        'Building Lyroo since 2024: a multi-tenant SaaS and LyrooPOS, an offline-first point of sale with an embedded DIAN electronic-invoicing engine, in production with paying customers.',
     },
     {
       title: 'Core banking @ COFINCAFE',
       description:
-        "Developing and supporting a cooperative's core banking system on Apache Fineract & Mifos.",
+        "Java 21 and Spring Boot 3 services and Angular screens for a cooperative's production banking platform on Apache Fineract.",
     },
     {
       title: 'Backend & architecture',
       description:
-        'Java · Spring Boot · Go · hexagonal architecture · microservices · clean code.',
+        'Java · Spring Boot · Quarkus · Node.js · Go · microservices · hexagonal architecture · AI agents over MCP.',
     },
     {
       title: 'DIAN e-invoicing core',
@@ -238,9 +238,9 @@ const en: Translation = {
 
 const es: Translation = {
   meta: {
-    title: 'Andrew Garcia | Ingeniero de Software Backend — Java, Spring Boot, Go',
+    title: 'Andrew Garcia | Desarrollador Full Stack — Java, Spring Boot, Node.js, React',
     description:
-      'Andrew Garcia Mosquera — ingeniero de software backend en Armenia, Colombia. Java y Spring Boot, Go y arquitectura de software. Fundador de Lyroo, donde construyo LyrooPOS con un motor de facturación electrónica DIAN incrustado. Disponible para roles backend y full-stack.',
+      'Andrew Garcia Mosquera — desarrollador full stack en Armenia, Colombia, con más de 4 años en producción: Java con Spring Boot y Quarkus, Node.js con NestJS, React y Angular. Fundador de Lyroo, donde construyo LyrooPOS con un motor de facturación electrónica DIAN incrustado. Disponible para roles remotos backend y full stack.',
   },
   nav: {
     home: 'Inicio',
@@ -255,8 +255,8 @@ const es: Translation = {
     typewriter: [
       'Desarrollador Backend',
       'Ingeniero de Software',
+      'Desarrollador Full Stack',
       'Fundador de Startup',
-      'Ingeniero QA',
       'Solucionador de Problemas',
     ],
     description: (headline, location) =>
@@ -302,17 +302,17 @@ const es: Translation = {
     {
       title: 'Fundador de Lyroo',
       description:
-        'Desarrollo LyrooPOS — un punto de venta offline-first con un motor de facturación electrónica DIAN embebido. v1.2 en producción con los primeros clientes activos, además de Lyroo Build, un estudio de software a la medida.',
+        'Construyo Lyroo desde 2024: un SaaS multi-tenant y LyrooPOS, un punto de venta offline-first con motor de facturación electrónica DIAN embebido, en producción con clientes que pagan.',
     },
     {
       title: 'Core bancario @ COFINCAFE',
       description:
-        'Desarrollo y soporte del core bancario de una cooperativa sobre Apache Fineract y Mifos.',
+        'Servicios en Java 21 y Spring Boot 3 y pantallas en Angular para la plataforma bancaria en producción de una cooperativa, sobre Apache Fineract.',
     },
     {
       title: 'Backend y arquitectura',
       description:
-        'Java · Spring Boot · Go · arquitectura hexagonal · microservicios · código limpio.',
+        'Java · Spring Boot · Quarkus · Node.js · Go · microservicios · arquitectura hexagonal · agentes de IA con MCP.',
     },
     {
       title: 'Core de facturación DIAN',

@@ -2,7 +2,7 @@ import type { CVData } from '../types';
 
 export const cvData: CVData = {
   name: "Andrew Garcia Mosquera",
-  headline: "Software Engineer · Founder of Lyroo",
+  headline: "Full-Stack Software Engineer · Founder of Lyroo",
   location: "Armenia, Quindio, Colombia",
   email: "contact@andrewgarcia.dev",
   phone: "+57 320 657 4470",
@@ -19,7 +19,7 @@ export const cvData: CVData = {
       url: "https://github.com/DrewGGM"
     }
   ],
-  summary: "Software engineer and founder of Lyroo S.A.S, a Colombian startup building LyrooPOS — an offline-first point of sale with an embedded DIAN electronic invoicing engine. Specialized in backend development and application architecture (Java/Spring Boot, Go, hexagonal architecture). Currently building core banking systems at COFINCAFE and full-stack client software at JAMS Technologies, while leading product and engineering at Lyroo. Strong foundation in QA, clean code and agile methodologies.",
+  summary: "Full-stack software engineer with 4+ years shipping software to production: Java with Spring Boot and Quarkus and Node.js with NestJS on the back end, React and Angular with TypeScript on the front end. I build Java 21 and Spring Boot 3 services for the production banking platform of a financial cooperative (Apache Fineract), and I founded Lyroo, a multi-tenant SaaS with paying customers. I work with AI coding agents every day and build AI features: MCP agents and RAG with pgvector.",
   education: [
     {
       institution: "Institucion Universitaria EAM",
@@ -27,7 +27,8 @@ export const cvData: CVData = {
       degree: "Bachelor's Degree",
       startDate: "2023-02",
       endDate: "present",
-      location: "Armenia, Colombia"
+      location: "Armenia, Colombia",
+      summary: "In progress, expected June 2027 · GPA 4.53/5.0"
     },
     {
       institution: "TripleTen LatAm",
@@ -50,67 +51,80 @@ export const cvData: CVData = {
   experience: [
     {
       company: "Financiera Cofincafé (Cooperativa de Ahorro y Crédito)",
-      position: "Junior Software Developer",
+      position: "Junior Java Developer",
       startDate: "2026-08",
       endDate: "present",
       location: "Armenia, Quindio, Colombia",
-      summary: "Hired into a permanent engineering role after the internship, continuing on the cooperative's core banking platform.",
+      summary: "Production banking platform of a savings and credit cooperative.",
       highlights: [
-        "Developing and maintaining features on the Apache Fineract core banking system",
-        "Supporting financial products and banking module configuration in production"
+        "Build Java 21 and Spring Boot 3 services that call the core (Apache Fineract, on AWS) through an API Gateway with Feign, plus Angular screens on a fork of the Mifos Web App",
+        "Caught two defects before production: a regression that approved joint accounts without a co-holder and a misconfigured parameter that disabled a tax cap; wrote 31 integration tests for my latest ticket (JUnit 5, Mockito)",
+        "Built the membership-stage validation in the loan origination flow; Scrum with Jira, one branch per ticket and peer-reviewed merge requests"
+      ]
+    },
+    {
+      company: "Financiera Cofincafé (Cooperativa de Ahorro y Crédito)",
+      position: "Software Development Intern",
+      startDate: "2026-01",
+      endDate: "2026-07",
+      location: "Armenia, Quindio, Colombia",
+      summary: "University internship on the cooperative's core banking system, built on Apache Fineract and Mifos.",
+      highlights: [
+        "Implemented financial products and configured banking modules on Apache Fineract and Mifos",
+        "Resolved production issues and contributed to system improvements"
+      ]
+    },
+    {
+      company: "Lyroo S.A.S",
+      position: "Founder & Software Engineer (part-time)",
+      startDate: "2024-01",
+      endDate: "present",
+      location: "Armenia, Quindio, Colombia · Remote",
+      summary: "Multi-tenant SaaS for Colombian small businesses, built part-time alongside full-time employment.",
+      highlights: [
+        "Multi-tenant REST API in Node.js with NestJS and Prisma on PostgreSQL and Redis: OpenAPI contract (40 endpoints), tenant isolation, role-based permissions and 385 automated tests, shipped through 8 CI/CD pipelines with Docker. In production with paying customers",
+        "Front end of the main product in React 18 and TypeScript, an accounting PWA and three web apps with real-time views over WebSocket; micro-frontends; mobile apps first in React Native, now in Kotlin",
+        "Built an offline-first point of sale with a DIAN electronic invoicing engine (UBL 2.1), rewrote its back end in Go without losing features, and integrated AI agents through MCP"
       ]
     },
     {
       company: "JAMS Technologies",
       position: "Full Stack Developer",
-      startDate: "2026-04",
-      endDate: "present",
+      startDate: "2023-06",
+      endDate: "2025-12",
       location: "Colombia · Remote",
-      summary: "Building custom web and mobile software for clients at a Colombian development studio, from MVPs through to scalable enterprise platforms.",
+      summary: "Custom software for the company's external clients, from specification to production.",
       highlights: [
-        "Developing full-stack features across the front end, API and database",
-        "Delivering client projects to production against agreed scope and deadlines"
+        "REST APIs and microservices in Java (Spring Boot and Quarkus) and in Node.js with NestJS, on SQL databases and MongoDB; stored procedures and triggers in Oracle PL/SQL that still run in production",
+        "Front ends in Angular and in Next.js with React, including micro-frontends, wired to those APIs",
+        "Deployments on Google Cloud (GKE and Cloud Run) with Docker, monitored with Datadog"
       ]
     },
     {
-      company: "Financiera Cofincafé (Cooperativa de Ahorro y Crédito)",
-      position: "Development Intern",
-      startDate: "2026-01",
-      endDate: "2026-07",
-      location: "Armenia, Quindio, Colombia",
-      summary: "Assisted in the development and support of the core banking system using Apache Fineract and Mifos.",
+      company: "Freelance",
+      position: "Freelance Software Developer",
+      startDate: "2022-01",
+      endDate: "2023-05",
+      location: "Quindio, Colombia",
+      summary: "Custom software for local businesses in Quindío, with clients by referral.",
       highlights: [
-        "Helped implement financial products and configure banking modules",
-        "Resolved issues and contributed to system improvements",
-        "Worked with the Apache Fineract and Mifos open-source banking platform"
-      ]
-    },
-    {
-      company: "Lyroo S.A.S",
-      position: "Founder & Lead Software Engineer",
-      startDate: "2025-05",
-      endDate: "present",
-      location: "Armenia, Quindio, Colombia · Remote-first",
-      summary: "Founded Lyroo, a software startup for Colombian SMBs: LyrooPOS — a desktop point of sale with an embedded DIAN electronic invoicing engine (offline-first, unlimited invoicing with no per-document fees) — and Lyroo Build, a boutique custom software studio.",
-      highlights: [
-        "Built LyrooPOS end-to-end: Go (Wails) backend with 31+ services + React 18 frontend over PostgreSQL — v1.2 in production, first active customers since July 2026",
-        "Engineered an embedded DIAN e-invoicing core (UBL 2.1) — unlimited electronic invoicing without third-party APIs or per-folio costs",
-        "Designed offline-first architecture: local data with AES-256 encrypted cloud backups, real-time kitchen/waiter apps via WebSocket, Bold payment terminals",
-        "Lead product, engineering, sales and customer onboarding, including DIAN digital-certificate management for clients"
+        "Inventory and product systems for La Lechona del Parque S.A.S. (Parque Nacional del Café; it later adopted LyrooPOS), a delicatessen and El Café de Alfredo (Barcelona, Quindío)",
+        "Website of La Taquería AXM; Spring Boot, TypeScript, React and Python"
       ]
     }
   ],
   skills: [
-    { label: "Languages", details: "Java, Go, TypeScript, Python, SQL" },
-    { label: "Frameworks & Libraries", details: "Spring Boot, React, Node.js, Next.js, Angular, Wails, Selenium" },
-    { label: "DevOps & Tools", details: "Git, Docker, Cloudflare (Pages/D1/R2), Scrum" },
-    { label: "Software Engineering", details: "OOP, Design Patterns, Data Structures, Clean Code, Hexagonal Architecture, Microservices" },
-    { label: "Areas of Expertise", details: "Backend & Frontend Development, Software Architecture, QA, Usability" }
+    { label: "Back end", details: "Java 21, Spring Boot 3, Quarkus, Spring Security, JPA/Hibernate, Node.js, NestJS, Prisma, Go, Python; REST, OpenAPI, SOAP/WSDL, WebSocket, microservices" },
+    { label: "Front end & mobile", details: "TypeScript, JavaScript, React 18, Next.js, Angular, micro-frontends, Tailwind CSS, PWA, React Native, Kotlin (Jetpack Compose)" },
+    { label: "Data & messaging", details: "PostgreSQL, MySQL, SQL Server, Oracle (PL/SQL), MongoDB, Redis, pgvector; RabbitMQ, Kafka, IBM MQ" },
+    { label: "Cloud & DevOps", details: "Docker, GitHub Actions, GitLab CI, AWS, Google Cloud (GKE, Cloud Run), Cloudflare (Workers/Pages/D1/R2), Linux, Datadog" },
+    { label: "AI", details: "Daily AI-assisted development with Claude Code, Cursor, GitHub Copilot and OpenCode; AI agents over MCP; RAG with hybrid vector and full-text search" },
+    { label: "Quality & practices", details: "JUnit 5, Mockito, Vitest, Playwright; hexagonal architecture, DDD, Spec-Driven Development, clean code; Scrum, Jira" }
   ],
   certifications: [
     { title: "Spring Boot: Backend Enterprise Professional Certificate", issuer: "Dev Senior Code", date: "Dec 2025", certificateUrl: "/certificates/devseniorcode%20springboot.pdf" },
     { title: "QA Engineer Bootcamp", issuer: "TripleTen LatAm", date: "Dec 2024 - Jun 2025", certificateUrl: "/certificates/QAEngineer%20Tripleten.pdf" },
-    { title: "Scrum Fundamentals Certified (SFC)", issuer: "VMEdu inc", date: "Feb 2024", certificateUrl: "/certificates/scrumcertified.pdf" },
+    { title: "Scrum Fundamentals Certified (SFC)", issuer: "SCRUMstudy", date: "Aug 2024", certificateUrl: "/certificates/scrumcertified.pdf" },
     { title: "Desarrollo Web y UX/UI", issuer: "Next U", date: "Feb 2022", certificateUrl: "/certificates/nextU-DesarrolloWeb%20UXUI.pdf" },
     { title: "DevOps, APIs and Microservices Architecture Fundamentals", issuer: "Udemy", date: "Feb 2025" },
     { title: "Angular", issuer: "Edutin Academy", date: "Mar 2025" },
@@ -118,16 +132,16 @@ export const cvData: CVData = {
   ],
   languages: [
     { label: "Spanish", details: "Native" },
-    { label: "English", details: "Professional" }
+    { label: "English", details: "B2" }
   ],
   ventures: [
     {
       name: "Lyroo",
       tagline: "Software for Colombian SMBs",
       description:
-        "The startup I founded and lead as principal engineer. Lyroo builds offline-first business software for Colombian SMBs, anchored on a DIAN electronic invoicing engine I wrote from scratch — so our products invoice without paying a third party per document. LyrooPOS is in production with paying customers; the rest of the product line is in active development.",
+        "The startup I founded and build as its software engineer. Lyroo builds offline-first business software for Colombian SMBs, anchored on a DIAN electronic invoicing engine I wrote from scratch — so our products invoice without paying a third party per document. LyrooPOS is in production with paying customers; the rest of the product line is in active development.",
       url: "https://lyroo.com.co",
-      role: "Founder & Lead Engineer",
+      role: "Founder & Software Engineer",
       products: ["lyroo-pos", "dian-engine", "liria", "lyfin", "lydeck"]
     }
   ],
@@ -138,13 +152,13 @@ export const cvData: CVData = {
       title: "LyrooPOS — Restaurant Point of Sale",
       tagline: "Offline-first desktop POS with embedded DIAN e-invoicing.",
       description:
-        "Lyroo's flagship product: a desktop point of sale for Colombian restaurants, in production at v1.2 with paying customers since July 2026. Touchscreen sales, real-time kitchen and waiter apps over WebSocket, inventory with automatic deduction and split billing.",
+        "Lyroo's flagship product: a desktop point of sale for Colombian restaurants, in production with paying customers. Touchscreen sales, real-time kitchen and waiter apps over WebSocket, inventory with automatic deduction and split billing.",
       highlights: [
         "DIAN electronic invoicing embedded in the app itself — no third-party API, no per-document fee.",
         "Offline-first: it keeps selling with the internet down and syncs to the DIAN when the connection returns.",
         "Go (Wails) backend with 31+ services over PostgreSQL, Bold card terminals, and AI automation over MCP.",
       ],
-      role: "Founder & Lead Engineer",
+      role: "Founder & Software Engineer",
       year: "2025 — present",
       techStack: ["Go", "Wails", "React", "TypeScript", "PostgreSQL", "WebSocket"],
       links: [
@@ -159,8 +173,7 @@ export const cvData: CVData = {
       ],
       status: "completed",
       category: "startup",
-      featured: true,
-      inCv: true
+      featured: true
     },
     {
       slug: "dian-engine",
@@ -181,7 +194,7 @@ export const cvData: CVData = {
       tagline: "AI micro-dramas and webtoons for the Spanish-speaking market.",
       description:
         "A streaming platform for vertical micro-dramas (50–100 episodes of 1–2 minutes) and AI-assisted comics, with a co-creating community and radical-transparency monetization: coins that never expire, full price shown up front, server-side verified rewarded ads, and one-click VIP cancellation. Built on a double-entry, idempotent coin ledger with a three-way unlock gate (free / coins / ad).",
-      role: "Founder & Lead Engineer",
+      role: "Founder & Software Engineer",
       year: "2026",
       techStack: ["NestJS", "Prisma", "PostgreSQL", "Redis", "React Native (Expo)", "React"],
       privateRepo: true,
@@ -194,7 +207,7 @@ export const cvData: CVData = {
       tagline: "Local-first expenses, debts and budgets. Private by design.",
       description:
         "A personal finance app for Colombia — expenses, debts, budgets and payment reminders — across an Android (Kotlin/Compose) and a PWA (React/TS) client. Everything works offline and lives encrypted on the device. Money is integer minor units only (COP has no cents), and the two clients are kept in lockstep by shared golden vectors both test suites run in CI, since there is no shared KMP layer.",
-      role: "Founder & Lead Engineer",
+      role: "Founder & Software Engineer",
       year: "2026",
       techStack: ["Kotlin", "Jetpack Compose", "React", "TypeScript", "SQLCipher"],
       privateRepo: true,
@@ -207,7 +220,7 @@ export const cvData: CVData = {
       tagline: "An agent-neutral terminal, harness console and Git client.",
       description:
         "A GPU-rendered terminal that doubles as the control panel for the CLI coding agents you already use. Approvable diffs, live token and cost, MCP servers and permissions edited in a real UI that writes your CLI's own native config files, a lane-per-worktree visual Git client, and an embedded local model for offline command help. Agent-neutral by design: no account, no telemetry.",
-      role: "Founder & Lead Engineer",
+      role: "Founder & Software Engineer",
       year: "2026",
       techStack: ["Rust", "Tauri", "React", "TypeScript", "WebGPU"],
       privateRepo: true,
@@ -243,8 +256,7 @@ export const cvData: CVData = {
       ],
       status: "completed",
       category: "product",
-      featured: true,
-      inCv: true
+      featured: true
     },
     {
       slug: "project-blueprint",
@@ -293,8 +305,7 @@ export const cvData: CVData = {
         { label: "Web app", url: "https://github.com/DrewGGM/Proyecto-AppsEmpresariales-VetApp", kind: "repo" }
       ],
       status: "completed",
-      category: "academic",
-      inCv: true
+      category: "academic"
     },
     {
       slug: "airbnb-clone",

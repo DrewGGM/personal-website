@@ -113,7 +113,7 @@ function buildDocumentXml(data: CVData, labels: CVLabels): string {
     ]),
 
     // ── Proyectos ─────────────────────────────────────────────────────────
-    heading(labels.sections.projects),
+    ...(projects.length ? [heading(labels.sections.projects)] : []),
     ...projects.flatMap((p) => [
       para(run(p.title, { bold: true, size: 10.4 })),
       para(
